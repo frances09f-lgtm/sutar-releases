@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "notes": "- In-app updates: Check for updates in Settings, and a popup when a newer build exists.\n- Fresh start: no demo customers, the app opens empty on the phone and in the cloud.\n- Empty states on Home, Pending and Summary until the first customer is added.\n- Supabase sync with a quiet Synced indicator under the shop name.",
+  "url": "https://raw.githubusercontent.com/frances09f-lgtm/sutar-releases/main/SUTAR.apk",
+  "size": 9818450
+}
